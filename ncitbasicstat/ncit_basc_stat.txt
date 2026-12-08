@@ -1,0 +1,7 @@
+Type	Match Pattern	Exclude Retired?	Count	Rounded
+Concept		true	208397	210000
+Hierarchy		true	244590
+Property	P97	true	175025	175000
+Property	P325	true	62832
+Restriction		true	735183	735000
+Association		true	501212
